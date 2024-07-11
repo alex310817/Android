@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="toolbar" type="id" />
+    <item name="fab" type="id" />
+    <item name="scanner_container" type="id" />
+    <item name="nav_host_fragment_content_main" type="id" />
+    <item name="viewFinder" type="id" />
+    <item name="resultTextView" type="id" />
+</resources>
